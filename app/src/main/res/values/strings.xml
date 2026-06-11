@@ -1,3 +1,6 @@
 <resources>
     <string name="app_name">SUSTAINForAndroid</string>
+    <string name="empty_question">Please enter a question</string>
+    <string name="error_network">Network error, please try again</string>
+    <string name="error_response">Could not read response, please try again</string>
 </resources>
