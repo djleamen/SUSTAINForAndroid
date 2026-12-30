@@ -2,12 +2,12 @@
 SUSTAIN app for Android, built using Kotlin
 
 <picture>
-  <source srcset="SUSTAINOriginalWhiteTransparentCropped.png" media="(prefers-color-scheme: dark)">
-  <img src="SUSTAINOriginalBlackTransparentCropped.png" alt="SUSTAIN logo">
+  <source srcset="https://raw.githubusercontent.com/djleamen/SUSTAIN/main/application/assets/SUSTAINOriginalWhiteTransparentCropped.png" media="(prefers-color-scheme: dark)">
+  <img src="https://raw.githubusercontent.com/djleamen/SUSTAIN/main/application/assets/SUSTAINOriginalBlackTransparentCropped.png" alt="SUSTAIN logo">
 </picture>
 
 ## Overview
-SUSTAIN is an environmentally-friendly, token-optimized AI wrapper designed to reduce compute costs and increase productivity. By filtering out irrelevant words and phrases from prompts, SUSTAIN minimizes the number of tokens sent to and received from the AI, saving energy and boosting performance.
+SUSTAIN is an environmentally-friendly, token-optimized AI wrapper designed to reduce compute costs and increase productivity. By filtering out irrelevant words and phrases from prompts, SUSTAIN aims to minimize the number of tokens sent to and received from the AI, saving energy and boosting performance.
 
 Our mission is to deliver a sustainable, high-efficiency alternative to major large language models (LLMs) while maintaining powerful AI-driven results.🔋
 
@@ -29,36 +29,22 @@ SUSTAIN is a powerful, straight-to-the-point professional AI assistant.
 
 ---
 
-## Features
+## Status
 
-### **1. Token Optimization Pipeline**
-- Preprocesses user prompts to filter out unnecessary words (e.g., "Hello," "Thank you," etc.) and retain only the core intent.
-- Example Conversion:  
-  - **Input:** "Could you kindly explain machine learning? Thank you!" 
-  - **Refined input**: "explain machine learning"
+This app is an early prototype. It has one screen with a question box and an answer, and **the token optimization, local math and eco-feedback described above aren't in it yet**. Those features are in the [desktop](https://github.com/djleamen/SUSTAIN) and [web](https://github.com/djleamen/SUSTAINWebApp) apps.
 
-### **2. Short-Form AI Responses**
-- Limits responses to concise, actionable outputs using optimized `max_tokens` settings.
-- Example Output:
-  - **Refined input**: "explain machine learning"
-  - **Output:** "Machine learning is a field of AI that trains computers to learn patterns from data." 
+It can't get answers yet either. `MainActivity.kt` calls OpenAI's older completions endpoint with a placeholder API key and no model name.
 
-### **3. Environmentally-Aware Feedback**
-- Track token savings and display eco-friendly metrics to users.
-- Example:
-  - Token savings: 50%
-  - You have saved: 0.0023 kWh of power and 0.0009 metric tons of CO₂ emissions
+## Run it
 
----
+Open the folder in Android Studio and run the `app` configuration. You need the Android 15 SDK (API 35), and a device or emulator with Android 7.0 (API 24) or newer.
 
-## Roadmap
-- [x] Implement dynamic summarization based on context length
-- [x] Provide additional eco-feedback on overall token savings
-- [x] Enhance the GUI with more user-friendly features and customization options
-- [x] Convert to web app and deploy on Azure
-- [x] Implement math optimization pipeline
-- [x] Convert to Android, iOS apps
-- [ ] Implement caching for frequently requested queries to reduce API calls
+Don't put a real API key in `MainActivity.kt`: anyone with the app can extract it. Send requests through a server instead.
+
+## Next steps
+
+- [ ] Send messages through the SUSTAIN backend, for token optimization and local math
+- [ ] Show token, power and CO₂ savings
 
 ---
 
